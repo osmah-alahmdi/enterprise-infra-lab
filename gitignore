@@ -1,0 +1,69 @@
+# ---------- Secrets and credentials ----------
+.env
+*.env
+!.env.example
+secrets/
+*.key
+*.pem
+*.token
+*.pfx
+passwords*.txt
+pass.txt
+pass.text
+credentials*
+*_secret*
+
+# ---------- Service data (contain hashes, tokens, user data) ----------
+n8n-data/
+adguard/work/
+adguard/conf/
+AdGuardHome.yaml
+zabbix-data/
+mysql-data/
+mariadb-data/
+
+# ---------- Large lab artifacts ----------
+*.iso
+*.ova
+*.ovf
+*.vmdk
+*.vmx
+*.vmem
+*.vmsd
+*.vmss
+*.nvram
+*.vma
+*.vma.zst
+*.vma.lzo
+*.tar.gz
+*.zip
+*.deb
+*.rpm
+*.msi
+
+# ---------- Raw / unredacted documentation ----------
+docs/raw/
+docs/unredacted/
+screenshots-raw/
+*.pdf
+
+# ---------- Logs, temp and backups ----------
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# ---------- Python (integration scripts) ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---------- OS and editor files ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
