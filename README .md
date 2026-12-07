@@ -474,7 +474,7 @@ Open the Wazuh dashboard → *Threat Hunting / Events*, filter by `rule.level` 7
 
 ## Screenshots
 
-Place images in `docs/images/` using these names.
+
 
 | | |
 |---|---|
